@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Dashboard - Network Science</title>
+  <!-- Load Inter font from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+  <div class="dashboard-container" id="app-container">
+    <!-- Left Navigation Panel -->
+    <aside class="sidebar" id="dashboard-sidebar">
+      <div class="sidebar-header">
+        <div class="brand-info">
+          <h1 class="brand-title">Global Dashboard</h1>
+          <p class="brand-subtitle">Network Science</p>
+        </div>
+        <button class="toggle-btn" aria-label="Toggle Sidebar">
+          <i data-lucide="layout-sidebar"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#home" class="nav-item active" id="nav-home">
+          <i data-lucide="home"></i>
+          <span>Home</span>
+        </a>
+        <a href="#bees" class="nav-item" id="nav-bees">
+          <i data-lucide="hexagon"></i>
+          <span>Bees</span>
+        </a>
+        <a href="#organization" class="nav-item" id="nav-org">
+          <i data-lucide="building-2"></i>
+          <span>Organization</span>
+        </a>
+        <a href="#access" class="nav-item" id="nav-access">
+          <i data-lucide="shield-check"></i>
+          <span>Access Control</span>
+        </a>
+        <a href="#api" class="nav-item" id="nav-api">
+          <i data-lucide="code-2"></i>
+          <span>API Management</span>
+        </a>
+        <a href="#analytics" class="nav-item" id="nav-analytics">
+          <i data-lucide="bar-chart-2"></i>
+          <span>Analytics</span>
+        </a>
+        <div class="nested-chat-list" id="nested-chat-list"></div>
+        <a href="#logs" class="nav-item" id="nav-logs">
+          <i data-lucide="file-text"></i>
+          <span>Logs</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-profile">
+          <div class="avatar">VR</div>
+          <div class="user-details">
+            <p class="user-name">Vishal Rao</p>
+            <p class="user-role">Owner</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="main-content-panel">
+      
+      <!-- VIEW: HOME PAGE -->
+      <div id="view-home" class="content-view">
+        <!-- Header Banner -->
+        <div class="overview-banner">
+          <div class="banner-icon-container">
+            <i data-lucide="building-2" class="banner-icon"></i>
+          </div>
+          <div class="banner-text">
+            <h2>Platform Overview</h2>
+            <p>Welcome back, Vishal Rao</p>
+          </div>
+        </div>
+
+        <!-- Section: Organizations & Nectar -->
+        <section class="dashboard-section">
+          <div class="section-header">
+            <h3>Organizations & Nectar</h3>
+            <p>Overview of organizations and nectar metering.</p>
+          </div>
+
+          <div class="cards-grid-two">
+            <!-- Organizations Sub-section -->
+            <div class="card-container">
+              <h4 class="card-section-title">Organizations</h4>
+              <div class="stat-card">
+                <div class="stat-main">
+                  <div class="stat-info">
+                    <span class="stat-label">TOTAL ORGANIZATIONS</span>
+                    <span class="stat-value">24</span>
+                  </div>
+                  <div class="stat-icon-wrapper blue-bg">
+                    <i data-lucide="building-2"></i>
+                  </div>
+                </div>
+                <div class="stat-footer">Organizations in scope.</div>
+              </div>
+            </div>
+
+            <!-- Nectar Metering Sub-section -->
+            <div class="card-container">
+              <h4 class="card-section-title">Nectar Metering</h4>
+              <div class="stat-cards-row">
+                <!-- Total Nectar -->
+                <div class="stat-card flex-1">
+                  <div class="stat-main">
+                    <div class="stat-info">
+                      <span class="stat-label">TOTAL NECTAR</span>
+                      <span class="stat-value">9,21,750</span>
+                    </div>
+                    <div class="stat-icon-wrapper orange-bg">
+                      <i data-lucide="coins"></i>
+                    </div>
+                  </div>
+                  <div class="stat-footer">Nectar allocated.</div>
+                </div>
+
+                <!-- Nectar Consumed -->
+                <div class="stat-card flex-1">
+                  <div class="stat-main">
+                    <div class="stat-info">
+                      <span class="stat-label">NECTAR CONSUMED</span>
+                      <span class="stat-value">94,070.61</span>
+                    </div>
+                    <div class="stat-icon-wrapper purple-bg">
+                      <i data-lucide="activity"></i>
+                    </div>
+                  </div>
+                  <div class="stat-footer">Nectar consumed.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Users -->
+        <section class="dashboard-section">
+          <div class="section-header">
+            <h3>Users</h3>
+            <p>User adoption overview.</p>
+          </div>
+
+          <div class="card-container">
+            <div class="stat-cards-three-row">
+              <!-- Users Allowed -->
+              <div class="stat-card flex-1">
+                <div class="stat-main">
+                  <div class="stat-info">
+                    <span class="stat-label">USERS ALLOWED</span>
+                    <span class="stat-value">943</span>
+                  </div>
+                  <div class="stat-icon-wrapper light-blue-bg">
+                    <i data-lucide="users"></i>
+                  </div>
+                </div>
+                <div class="stat-footer">Total seats.</div>
+              </div>
+
+              <!-- Users Onboarded -->
+              <div class="stat-card flex-1">
+                <div class="stat-main">
+                  <div class="stat-info">
+                    <span class="stat-label">USERS ONBOARDED</span>
+                    <span class="stat-value">490</span>
+                  </div>
+                  <div class="stat-icon-wrapper green-bg">
+                    <i data-lucide="user-plus"></i>
+                  </div>
+                </div>
+                <div class="stat-footer">Created users.</div>
+              </div>
+
+              <!-- Active Users -->
+              <div class="stat-card flex-1">
+                <div class="stat-main">
+                  <div class="stat-info">
+                    <span class="stat-label">ACTIVE USERS</span>
+                    <span class="stat-value">482</span>
+                  </div>
+                  <div class="stat-icon-wrapper green-bg">
+                    <i data-lucide="user-check"></i>
+                  </div>
+                </div>
+                <div class="stat-footer">Currently active.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW: ANALYTICS PAGE (FULLSCREEN AI ASSISTANT LANDING VIEW) -->
+      <div id="view-analytics" class="content-view hidden">
+        <!-- Top Navigation Bar exactly matching the mockup -->
+        <header class="fullscreen-top-bar">
+          <div class="brand-logo">AI Impact Analytics</div>
+        </header>
+
+        <!-- Center Content Box (Centered vertically and horizontally) -->
+        <div class="fullscreen-center-content">
+          <div id="analytics-landing-state" class="analytics-landing-box">
+            <h2 class="center-title">Analytics</h2>
+            
+            <div class="suggestions-grid">
+              <div class="suggestion-card" data-suggestion="Platform Overview">
+                <span class="card-title">Platform Overview</span>
+                <span class="card-desc">Quick summary of your platform.</span>
+              </div>
+              <div class="suggestion-card" data-suggestion="Nectar Consumption">
+                <span class="card-title">Nectar Consumption</span>
+                <span class="card-desc">View Nectar allocation and usage.</span>
+              </div>
+              <div class="suggestion-card" data-suggestion="User Analytics">
+                <span class="card-title">User Analytics</span>
+                <span class="card-desc">Monitor onboarding and active users.</span>
+              </div>
+              <div class="suggestion-card" data-suggestion="Organization Insights">
+                <span class="card-title">Organization Insights</span>
+                <span class="card-desc">Explore organization-level metrics.</span>
+              </div>
+              <div class="suggestion-card" data-suggestion="AI Usage">
+                <span class="card-title">AI Usage</span>
+                <span class="card-desc">Analyze model and agent usage.</span>
+              </div>
+              <div class="suggestion-card" data-suggestion="Usage Trends">
+                <span class="card-title">Usage Trends</span>
+                <span class="card-desc">Track adoption and platform growth.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic minimal chat feed container inside the same fullscreen view -->
+          <div id="analytics-chat-state" class="analytics-chat-box hidden">
+            <div class="fullscreen-messages-list" id="fullscreen-messages-list">
+              <!-- Rendered dynamically by JavaScript -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Bottom Chat Input Bar -->
+        <footer class="fullscreen-input-container">
+          <div class="fullscreen-input-wrapper">
+            <div class="input-logo-badge hidden" id="input-logo-badge">
+              <i data-lucide="shield"></i>
+            </div>
+            <button class="connector-btn disconnected" id="connector-btn" aria-label="Database connector">
+              <i data-lucide="plug"></i>
+            </button>
+            <input type="text" id="fullscreen-input-field" placeholder="Ask anything about your platform analytics..." />
+            <button class="fullscreen-send-btn" id="fullscreen-send-btn" aria-label="Send message">
+              <i data-lucide="send"></i>
+            </button>
+          </div>
+          <div class="disclaimer-footer">
+            NS Office.AI can make mistakes. Check important info.
+          </div>
+        </footer>
+      </div>
+
+      <!-- PLACEHOLDER VIEWS FOR OTHER MENU ITEMS -->
+      <div id="view-placeholder" class="content-view hidden">
+        <div class="placeholder-container">
+          <i data-lucide="construction" class="placeholder-icon"></i>
+          <h2 class="placeholder-title">Under Construction</h2>
+          <p class="placeholder-subtitle">This page is part of the sidebar navigation but is not configured for this specific view.</p>
+          <a href="#home" class="back-home-btn">Go to Home</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Modal 1: Connect Apps -->
+  <div class="modal-backdrop hidden" id="modal-connect-apps">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="close-modal-apps" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <h3 class="modal-title">Connect Apps</h3>
+      <div class="modal-app-row">
+        <div class="app-info">
+          <i data-lucide="database" class="app-icon"></i>
+          <span class="app-name">ClickHouse Database</span>
+        </div>
+        <button class="app-connect-btn" id="connect-clickhouse-btn">Connect</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: ClickHouse Credentials Form -->
+  <div class="modal-backdrop hidden" id="modal-clickhouse-creds">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="close-modal-creds" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <h3 class="modal-title" style="margin-bottom: 20px;">Connect ClickHouse</h3>
+      <div class="modal-form-wrapper">
+        <div class="form-group">
+          <label for="db-username">User</label>
+          <input type="text" id="db-username" value="default" />
+        </div>
+        <div class="form-group">
+          <label for="db-password">Password</label>
+          <input type="password" id="db-password" placeholder="Optional" />
+        </div>
+        <div class="modal-action-row">
+          <button class="modal-cancel-btn" id="cancel-creds-btn">Cancel</button>
+          <button class="modal-submit-btn" id="submit-creds-btn">Connect</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lucide Icons library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main application script -->
+  <script src="app.js"></script>
+</body>
+</html>
